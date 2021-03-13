@@ -26,3 +26,5 @@
 *.eslintcache
 
 /api/public
+config.bat
+node_modules
